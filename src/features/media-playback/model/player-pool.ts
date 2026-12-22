@@ -18,12 +18,7 @@ function isNotAllowedError(error: unknown) {
 }
 
 export type PlayerStatus =
-	| 'loading'
-	| 'ready'
-	| 'playing'
-	| 'paused'
-	| 'blocked'
-	| 'error'
+	'loading' | 'ready' | 'playing' | 'paused' | 'blocked' | 'error'
 
 export type PoolEntry = {
 	index: number
