@@ -112,7 +112,7 @@ src/
   (`src/shared/ui/sonner.tsx`); fire with `toast(...)`
 - **class-variance-authority** + **clsx** + **tailwind-merge** for class composition (`cn()` in `src/shared/lib/utils.ts`)
 
-To add a shadcn component: `pnpx shadcn@latest add <component>`
+To add a shadcn component: `pnpm exec shadcn add <component>`
 
 ## Data fetching
 
